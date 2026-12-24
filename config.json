@@ -1,0 +1,10 @@
+{
+  "host": "tf.sauc.in",
+  "port": 25565,
+  "username": "GyroII",
+  "version": "26.2",
+  "auth": "offline",
+  "commandSpy": true,
+  "defaultPermissionLevel": 0,
+  "jailMaxDurationMs": 30000
+}

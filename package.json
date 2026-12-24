@@ -1,0 +1,12 @@
+{
+  "name": "genericbot",
+  "version": "1.5.0",
+  "description": "GenericBot Minecraft client bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@wp2508/mineflayer": "4.42.10"
+  }
+}
